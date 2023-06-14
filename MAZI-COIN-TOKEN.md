@@ -1,0 +1,2 @@
+Welcome to the MAZI-MAN-MMA wiki!
+THIS token is meant for well begin of old men i our community for there health, social life and expense we will occasional distribute this token to our community through airdrop and presale in other to increase token liquidity and usage# we have other tokens minted on Renec blockchain and listed on Nemoswap dex such tokens like MAZI DOGE MDG It will be use for animal care and  conservation,MAZI BABY MBY, MAZI LOVE,HEN COIN, MAIZE CORN , RBALL ETC All this tokens have various use
